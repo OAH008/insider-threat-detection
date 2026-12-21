@@ -1,0 +1,10 @@
+# CERT r4.2 data and anything derived from it row-by-row: never commit (see DATA_NOTICE.md)
+*.csv
+*.tar.bz2
+*.zip
+r4.2/
+answers/
+data/
+feature_columns.txt
+figures/
+.ipynb_checkpoints/
